@@ -1,0 +1,18 @@
+Constraints in SQL are rules applied to table columns to ensure data accuracy, consistency, and integrity.
+
+CREATE TABLE emp ( emp_id INT PRIMARY KEY , ename VARCHAR(30) NOT NULL, job_desc VARCHAR(20) DEFAULT 'unassigned', salary INT, pan VARCHAR(10) UNIQUE ); 
+
+INSERT INTO em (emp_id,ename, job_desc, salary, pan) VALUES (1,'Prem', 'Systems Administrator', 400000, 'ABCDE1234F'), (2,'Shan', 'Network Administrator', 100000, 'FGHIJ5678K'), (3,'Sai', 'Business Intelligence Analyst', 120000, 'KLMNO9876P'); 
+
+SELECT * FROM emp; 
+
+
+![Screenshot 2024-11-04 194240](https://github.com/user-attachments/assets/6eb343bc-1233-46bb-ac37-ee26d5969a47)
+
+
+
+EXPLANATION
+PRIMARY KEY: Uniquely identifies each record in a table and cannot contain null values.
+NOT NULL: Ensures that a column cannot have a null value, requiring data entry for that column.
+DEFAULT: Specifies a default value for a column when no value is provided during record insertion.
+UNIQUE: Ensures all values in a column are distinct, preventing duplicate entries.
