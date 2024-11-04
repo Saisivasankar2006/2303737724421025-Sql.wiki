@@ -12,7 +12,7 @@ SELECT * FROM emp;
 
 
 EXPLANATION
-PRIMARY KEY: Uniquely identifies each record in a table and cannot contain null values.
-NOT NULL: Ensures that a column cannot have a null value, requiring data entry for that column.
-DEFAULT: Specifies a default value for a column when no value is provided during record insertion.
-UNIQUE: Ensures all values in a column are distinct, preventing duplicate entries.
+1. PRIMARY KEY: Uniquely identifies each record in a table and cannot contain null values.
+2. NOT NULL: Ensures that a column cannot have a null value, requiring data entry for that column.
+3. DEFAULT: Specifies a default value for a column when no value is provided during record insertion.
+4. UNIQUE: Ensures all values in a column are distinct, preventing duplicate entries.
