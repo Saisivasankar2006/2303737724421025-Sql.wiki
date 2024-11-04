@@ -31,26 +31,9 @@ SELECT * FROM departments ORDER BY dept_name ASC;
 
 
 EXPLANATION
+
+
 DISTINCT removes duplicate rows from the result set, while ORDER BY arranges the rows in ascending or descending order based on specified columns.
 
-Pages 12
-Find a page…
-[Home](https://github.com/sundara-raghav/2303737724421031-SQL/wiki)
-[CONSTRAINTS](https://github.com/sundara-raghav/2303737724421031-SQL/wiki/CONSTRAINTS)
-[CREATING TABLE](https://github.com/sundara-raghav/2303737724421031-SQL/wiki/CREATING-TABLE)
-[DATE AND DATE FUNCTION](https://github.com/sundara-raghav/2303737724421031-SQL/wiki/DATE-AND-DATE-FUNCTION)
-[DISTINCT AND ORDER BY](https://github.com/sundara-raghav/2303737724421031-SQL/wiki/DISTINCT-AND-ORDER-BY)
-[DISTINCT](https://github.com/sundara-raghav/2303737724421031-SQL/wiki/DISTINCT-AND-ORDER-BY#distinct)
-[ORDER BY](https://github.com/sundara-raghav/2303737724421031-SQL/wiki/DISTINCT-AND-ORDER-BY#order-by)
-[EXPLANATION](https://github.com/sundara-raghav/2303737724421031-SQL/wiki/DISTINCT-AND-ORDER-BY#explanation)
-[FORGIEN KEY](https://github.com/sundara-raghav/2303737724421031-SQL/wiki/FORGIEN-KEY)
-[FUNCTIONS IN SQL](https://github.com/sundara-raghav/2303737724421031-SQL/wiki/FUNCTIONS-IN-SQL)
-[GROUP BY AND HAVING](https://github.com/sundara-raghav/2303737724421031-SQL/wiki/GROUP-BY-AND-HAVING)
-[JOINS](https://github.com/sundara-raghav/2303737724421031-SQL/wiki/JOINS)
-[SUBQUIERIES, ALL, ANY AND EXISTS](https://github.com/sundara-raghav/2303737724421031-SQL/wiki/SUBQUIERIES,-ALL,-ANY-AND-EXISTS)
-[VIEW](https://github.com/sundara-raghav/2303737724421031-SQL/wiki/VIEW)
-[WHERE CLAUSE and CONDITIONS](https://github.com/sundara-raghav/2303737724421031-SQL/wiki/WHERE-CLAUSE-and-CONDITIONS)
-Clone this wiki locally
-https://github.com/sundara-raghav/2303737724421031-SQL.wiki.git
-Footer
+
 
