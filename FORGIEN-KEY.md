@@ -10,7 +10,12 @@ SELECT * FROM project;
 
 SELECT * FROM EMP;
 
+![image](https://github.com/user-attachments/assets/f5ed3392-78f3-4522-9026-66f6ab5270f6)
+
+
 ![Screenshot 2024-11-04 193403](https://github.com/user-attachments/assets/e457b209-3d72-416e-96d9-f91fadbecc61)
+
+
 
 ![Screenshot 2024-11-04 193419](https://github.com/user-attachments/assets/d3678532-e5d6-4be5-9896-f8f5dfb95894)
 
