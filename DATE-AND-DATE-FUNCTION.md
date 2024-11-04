@@ -5,3 +5,7 @@ CREATE TABLE Studentattendance ( student_id INT PRIMARY KEY, student_name VARCHA
 
 
 ![image](https://github.com/user-attachments/assets/508b2b5e-e1cf-43fe-b502-463f300f63d9)
+
+
+EXPLANATION
+1.DATE is used for date values (year, month, day). 2.The function used is CURRENT_DATE.
