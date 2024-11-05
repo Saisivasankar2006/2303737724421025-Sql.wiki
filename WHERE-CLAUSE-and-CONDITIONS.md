@@ -73,13 +73,13 @@ AND Clause: Retrieves employees who are Software Engineers and earn more than 65
 
 OR Clause: Retrieves employees who are either Data Analysts or HR Managers.
 
-IN Clause: Retrieves employees whose names are Dev, Mukesh, or Dharshan.
+IN Clause: Retrieves employees whose names are Dhanush, Mani, or Dharshan.
 
 NOT IN Clause: Retrieves employees whose job description is not Product Manager or HR Manager.
 
 LIKE Clause: Retrieves employees whose names start with the letter 'D'.
 
-** UPDATE Clause:** Updates the salary of the employee 'Dev' to 75,000
+** UPDATE Clause:** Updates the salary of the employee 'Dhanush' to 75,000
 
 
 
