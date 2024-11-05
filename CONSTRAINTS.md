@@ -13,9 +13,6 @@ SELECT * FROM emp;
 
 ERRORS
 
-CREATE TABLE emp ( emp_id INT PRIMARY KEY , ename VARCHAR(30) NOT NULL, job_desc VARCHAR(20) DEFAULT 'unassigned', salary INT, pan VARCHAR(10) UNIQUE );
-
-INSERT INTO emp (emp_id,ename, job_desc, salary, pan) VALUES (1,'Prem', 'Systems Administrator', 400000, 'ABCDE1234F'), (2,'Shan', 'Network Administrator', 100000, 'FGHIJ5678K'), (3,'Sai', 'Business Intelligence Analyst', 120000, 'KLMNO9876P'); 
 
 SELECT * FROM em;
 
