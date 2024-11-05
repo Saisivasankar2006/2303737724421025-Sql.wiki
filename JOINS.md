@@ -22,6 +22,9 @@ INNER JOIN
 
 SELECT Employees.Name AS Employee, Departments.DeptName AS Department FROM Employees INNER JOIN Departments ON Employees.DeptID = Departments.DeptID;
 
+![image](https://github.com/user-attachments/assets/98e8c146-df9c-442e-acc1-45c6d124f079)
+
+
 ![image](https://github.com/user-attachments/assets/3fa93471-59b5-4ac9-9257-f4665a6516af)
 
 
